@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <style>
+        regpage{
+            margin:0;
+            background: linear-gradient(135deg, rgb(83, 83, 187), rgb(182, 57, 57));
+            padding: 20%;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+        .content{
+          
+            height: 100%;
+            min-width: fit-content;
+            max-width: 450px;
+            background: #fff;
+            padding:0px 15px 20px 15px;
+            height: 80%;
+            border-radius: 5px;
+            width: 100%;
+        }
+
+#reg {
+    grid-area: reg;
+    font-weight: bolder;
+    position: relative;
+}
+#reg::after{
+    width: 20%;
+    height: 2px;
+    border: solid 2px ;
+    border-radius: 5px;
+    position: absolute;
+    content: '';
+    margin-top: -5%;
+    background: linear-gradient(135deg, rgb(74, 74, 206), rgb(151, 76, 76));
+}
+
+#fn {
+    grid-area: fn;
+    font-weight: bolder;
+}
+#us {
+    grid-area: us;
+    font-weight: bolder;
+}
+#em {
+    grid-area: em;
+    font-weight: bolder;
+}
+#cp {
+    grid-area: cp;
+    font-weight: bolder;
+}
+
+#pn {
+    grid-area: pn;
+    font-weight: bolder;
+}
+#pw {
+    grid-area: pw;
+    font-weight: bolder;
+}
+#gd {
+    grid-area: gd;
+    font-weight: bolder;
+}
+#register {
+    grid-area: register;
+    height: 70%;
+    font-weight: bolder;
+    background: linear-gradient(135deg, rgb(49, 49, 155), rgb(107, 30, 30));
+}
+.content input{
+    height: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+}
+
+     form{
+        margin-top: -10%;
+        max-width: 430px;
+        min-width: auto;
+        height: 100%;
+        display: grid;
+        gap: 10px;
+        grid-template-areas: "reg reg"
+                                 " fn us"
+                                 "em pn"
+                                 " pw cp"
+                                 "gd gd "
+                                 " register register";
+        
+                                 
+}
+
+    </style>
+</head>
+<body>
+    <regpage>
+
+<div class="content">
+
+<div id="reg"> <h3>Registration</h3></div>
+<form>
+<div id="fn"> Full Name <input type="text" placeholder="Enter your name" id="fullname" required></div>
+<div id="us"> Username <input type="text" placeholder="Enter your username" id="usernmae" required></div>
+<div id="em">Email <input type="email" placeholder="Enter your email" id="email" required></div>
+<div id="pn">Phone Number <input type="text" placeholder="Enter your number" id="number" required></div>
+<div id="pw">Password <input type="password" placeholder="Enter your password" id="password" required></div>
+<div id="cp">Confirm password <input type="text" placeholder="Confirm your password" id="conpas" required></div>
+<div id="gd">Gender<br>
+    <input type="radio" id="male">
+    <label for="male" style="font-weight: lighter; font-size: smaller;">Male</label>
+    <input type="radio" id="male">
+    <label for="male" style="font-weight: lighter; font-size: smaller;">Female</label>
+    <input type="radio" id="male" >
+    <label for="male" style="font-weight: lighter; font-size: smaller;">Prefer not to say</label>
+</div>
+
+<button id="register"><a href="index.html">Register</a> </button>
+</form>
+</div>
+</regpage>
+</body>
+</html>
